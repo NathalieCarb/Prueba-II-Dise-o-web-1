@@ -1,0 +1,95 @@
+#hero {
+    background-image: url('../img/fondo/fondo1.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+}
+
+.unitec{
+    color:rgb(6, 27, 97);
+    font-weight: bold;
+    font-size: 60px;
+}
+
+.texto3{
+    font-size: 20px;
+
+}
+
+#about_us {
+    font-weight: bold;
+}
+
+.tamano-500 {
+    height: 300px;
+}
+
+.colorgris {
+    color:gray;
+    font-weight: bold;
+}
+
+.textwhite{
+    color:white;
+}
+
+
+
+
+.marcasimg {
+    max-height: 50px;
+
+}
+
+
+.call_to_action {
+    background: #007bff;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.contacto iframe {
+    border-radius: 8px;
+}
+
+.contacto{ 
+    border-radius: 6px;
+    box-shadow: none;
+    border: 1px solid #ccc;
+}
+
+
+footer {
+    font-size: 14px;
+    color: black;
+    background-color: #bdcddd;
+    background-size: cover;
+
+}
+
+.icono-grande {
+    font-size: 20px;
+    color: #106eea;
+}
+
+.iconogrande2{
+    font-size:  50px;
+    color:white;
+}
+
+
+
+.texto1 {
+    color: rgb(3, 3, 36);
+    font-weight: bold;
+}
+
+.texto2 {
+    font-weight: bold;
+    color: black;
+}
+
+.margen-arriba-y-abajo-60 {
+    padding-top: 60px;
+    padding-bottom: #106eea;
+}
